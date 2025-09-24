@@ -1,0 +1,16 @@
+{
+    "name": "Notes App",
+    "short_name": "Notes",
+    "description": "Ứng dụng ghi chú hỗ trợ Markdown và hoạt động offline",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#2196F3",
+    "icons": [
+        {
+            "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMjQiIGZpbGw9IiMyMTk2RjMiLz4KPHN2ZyB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjZmZmIiB4PSIzMiIgeT0iMzIiPgo8cGF0aCBkPSJtMTQuMTcgMTMuNzEgNC00LjM4Yy4zOS0uNDIuMzktMS4wOSAwLTEuNTFsLS45OC0uOThjLS4zOS0uNDItMS4wMy0uNDItMS40MiAwTDEyIDEuNGwtMy43Ny0uNjdjLS43NC0uMTMtMS40Ny4wNC0yIC41OWwtMS4xMSAxLjExYy0uNDIuNDItLjQyIDEuMDkgMCAxLjUxbDQgNC4zOGMuMzQuMzcuODYuNjMgMS40Ni42MnptLS4xNiAyLjI5LTUuMDcgNS4wN2MtLjM5LjM5LS4zOSAxLjAyIDAgMS40MWwuNzEuNzFjLjM5LjM5IDEuMDIuMzkgMS40MSAwbDUuMDctNS4wN2MuMzktLjM5LjM5LTEuMDIgMC0xLjQxbC0uNzEtLjcxYy0uMzktLjM5LTEuMDItLjM5LTEuNDEgMHoiLz4KPC9zdmc+Cjwvc3ZnPgo=",
+            "sizes": "192x192",
+            "type": "image/svg+xml"
+        }
+    ]
+}

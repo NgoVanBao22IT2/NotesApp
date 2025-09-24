@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes App</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#2196F3" />
+  </head>
+  <body>
+    <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+    <div class="app-container">
+      <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <button class="sidebar-close-btn" id="sidebarCloseBtn">×</button>
+          <h1>Ghi Chú</h1>
+          <button id="newNoteBtn" class="btn-primary">+ Tạo Mới</button>
+        </div>
+        <div class="search-container">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Tìm kiếm ghi chú..."
+          />
+        </div>
+        <div class="notes-list" id="notesList">
+          <!-- Notes will be rendered here -->
+        </div>
+      </div>
+
+      <div class="main-content">
+        <div class="editor-header">
+          <input
+            type="text"
+            id="noteTitle"
+            placeholder="Tiêu đề ghi chú..."
+            class="title-input"
+          />
+          <div class="editor-controls">
+            <button id="previewBtn" class="btn-secondary">Xem Trước</button>
+            <button id="saveBtn" class="btn-primary">Lưu</button>
+            <button id="deleteBtn" class="btn-danger">Xóa</button>
+          </div>
+        </div>
+
+        <div class="editor-container">
+          <div class="editor-panel">
+            <textarea
+              id="noteContent"
+              placeholder="Nhập nội dung ghi chú (hỗ trợ Markdown)..."
+            ></textarea>
+          </div>
+          <div class="preview-panel" id="previewPanel">
+            <div id="previewContent"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="status-bar">
+      <span id="statusText">Sẵn sàng</span>
+      <span id="offlineStatus" class="offline-indicator"></span>
+    </div>
+
+    <script src="markdown-parser.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "name": "notes-app",
+  "version": "1.0.0",
+  "description": "Ứng dụng ghi chú hỗ trợ Markdown và hoạt động offline",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 3000 -c-1",
+    "dev": "npx http-server -p 3000 -c-1 -o",
+    "build": "echo 'No build step required for vanilla HTML/CSS/JS'",
+    "serve": "npx http-server -p 8080 -c-1"
+  },
+  "keywords": [
+    "notes",
+    "markdown",
+    "offline",
+    "pwa"
+  ],
+  "author": "Notes App Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "."
+  },
+  "browserslist": [
+    "last 2 versions",
+    "> 1%"
+  ]
+}
